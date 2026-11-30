@@ -1,0 +1,6 @@
+{%- unless variant.available -%}
+  <form class="back-in-stock" data-variant-id="{{ variant.id }}">
+    <label>Email me when this size is back <input type="email" name="email" required></label>
+    <button type="submit">Notify me</button>
+  </form>
+{%- endunless -%}
