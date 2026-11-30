@@ -1,0 +1,10 @@
+{%- assign threshold = settings.free_shipping_threshold | times: 100 -%}
+{%- assign remaining = threshold | minus: cart.total_price -%}
+<div class="free-shipping-bar" role="status">
+  {%- if remaining > 0 -%}
+    You are {{ remaining | money }} away from free shipping.
+  {%- else -%}
+    You have free shipping.
+  {%- endif -%}
+  <progress max="{{ threshold }}" value="{{ cart.total_price }}"></progress>
+</div>
