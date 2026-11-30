@@ -1,0 +1,6 @@
+<div class="delivery-cutoff-banner">
+  Order by {{ section.settings.cutoff_date }} for delivery before Christmas.
+</div>
+{% schema %}
+{ "name": "Delivery cut-off banner", "settings": [ { "type": "text", "id": "cutoff_date", "label": "Cut-off date", "default": "Friday 18 December" } ] }
+{% endschema %}
